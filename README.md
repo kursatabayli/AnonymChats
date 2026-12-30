@@ -26,7 +26,7 @@ src/
 
 - [.NET 11 SDK](https://dotnet.microsoft.com/)
 - [Node.js 20+](https://nodejs.org/)
-- [Rust + `wasm-pack`](https://rustwasm.github.io/wasm-pack/) *(only required when modifying `src/mls_wasm`)*
+- [Rust + `wasm-pack`](https://github.com/wasm-bindgen/wasm-pack) *(only required when modifying `src/mls_wasm`)*
 
 ## Local Development
 
