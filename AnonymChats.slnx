@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AnonymChats.Api/AnonymChats.Api.csproj" />
+    <Project Path="src/AnonymChats.Shared/AnonymChats.Shared.csproj" />
+  </Folder>
+  <Folder Name="/src/mls_wasm/">
+    <File Path="src\mls_wasm\Cargo.lock" />
+    <File Path="src\mls_wasm\Cargo.toml" />
+  </Folder>
+  <Folder Name="/src/mls_wasm/src/">
+    <File Path="src\mls_wasm\src\lib.rs" />
+  </Folder>
+</Solution>
